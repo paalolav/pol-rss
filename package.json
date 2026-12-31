@@ -22,8 +22,8 @@
     "@microsoft/sp-office-ui-fabric-core": "1.23.2",
     "@microsoft/sp-property-pane": "1.23.2",
     "@microsoft/sp-webpart-base": "1.23.2",
-    "dompurify": "^3.4.14",
-    "html-react-parser": "^5.2.3",
+    "dompurify": "^3.5.2",
+    "html-react-parser": "^6.1.15",
     "react": "17.0.1",
     "react-dom": "17.0.1",
     "swiper": "^14.1.0",
@@ -53,6 +53,9 @@
   },
   "overrides": {
     "@rushstack/heft": "1.2.17",
-    "fast-uri": "3.1.5"
+    "fast-uri": "3.1.9",
+    "@rushstack/node-core-library": {
+      "semver": "7.8.6"
+    }
   }
 }
